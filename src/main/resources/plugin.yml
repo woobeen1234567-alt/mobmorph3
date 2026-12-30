@@ -1,0 +1,15 @@
+name: MobMorph
+version: 2.0.0
+main: kr.mobmorph.MobMorph
+api-version: "26.4"
+description: OP 전용 몹 변신 플러그인 (몹 안에 들어가는 방식)
+commands:
+  변신:
+    description: 원하는 몹 안에 들어가기 (OP 전용)
+    usage: /변신 <몹 이름|해제|목록>
+    aliases: [morph]
+    permission: mobmorph.use
+permissions:
+  mobmorph.use:
+    description: 몹으로 변신하기
+    default: op
